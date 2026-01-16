@@ -1,0 +1,20 @@
+{
+    "name": "chouaib/codeholic",
+    "autoload": {
+        "psr-4": {
+            "Chouaib\\Codeholic\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "chouaib",
+            "email": "choubbati@gmail.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "app\\": "./"
+        }
+    },
+    "require": {}
+}
